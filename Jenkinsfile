@@ -9,7 +9,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 // Clone your GitHub repository (update the URL if needed)
-                git branch: 'main', url: 'https://github.com/joginsuprita-20/MavenGuavaApp.git'
+                git branch: 'master', url: 'https://github.com/joginsuprita-20/MavenGuavaApp.git'
             }
         }
 
